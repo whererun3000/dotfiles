@@ -22,5 +22,5 @@ rex.bind("cmd+shift+j", "pane.focus", { direction = "down" })
 rex.bind("cmd+shift+k", "pane.focus", { direction = "up" })
 rex.bind("cmd+shift+l", "pane.focus", { direction = "right" })
 
-rex.bind("cmd+shift+p", "client.tab.previous")
-rex.bind("cmd+shift+n", "client.tab.next")
+rex.bind("cmd+shift+[", "client.tab.previous")
+rex.bind("cmd+shift+]", "client.tab.next")
