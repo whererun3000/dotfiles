@@ -1,0 +1,9 @@
+git:
+  diffRenderers:
+  - name: delta
+    type: stdinFilter
+    command: delta --side-by-side --paging=never --line-numbers
+  - name: native
+    type: rawGit
+
+  defaultDiffRenderer: delta
